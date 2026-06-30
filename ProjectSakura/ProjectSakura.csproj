@@ -63,24 +63,54 @@
 	</ItemGroup>
 
 	<ItemGroup>
+	  <Folder Include="Assets\Branding\Logo\" />
+	  <Folder Include="Assets\Branding\Icons\" />
+	  <Folder Include="Assets\Branding\Splash\" />
+	  <Folder Include="Assets\Mockups\" />
+	  <Folder Include="Assets\Marketing\" />
+	  <Folder Include="Assets\Sensei\Aiko\" />
+	  <Folder Include="Assets\Sensei\Hiro\" />
+	  <Folder Include="Assets\Sensei\Emi\" />
+	  <Folder Include="Assets\Sensei\Kenji\" />
+	  <Folder Include="Assets\Wallpapers\" />
+	  <Folder Include="docs\architecture\" />
+	  <Folder Include="docs\design\" />
+	  <Folder Include="docs\api\" />
+	  <Folder Include="docs\screenshots\" />
+	  <Folder Include="docs\ui\" />
 	  <Folder Include="Models\" />
 	  <Folder Include="Helpers\" />
 	  <Folder Include="Controls\" />
-	  <Folder Include="Assets\" />
 	  <Folder Include="Fonts\" />
 	  <Folder Include="Data\" />
 	  <Folder Include="Interfaces\" />
 	  <Folder Include="Navigation\" />
-	  <Folder Include="Services\" />
 	  <Folder Include="ViewModels\" />
-	  <Folder Include="Views\" />
 	</ItemGroup>
 
 	<ItemGroup>
 	  <MauiXaml Update="Themes\Colors.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>
+	  <MauiXaml Update="Themes\Controls.xaml">
+	    <Generator>MSBuild:Compile</Generator>
+	  </MauiXaml>
+	  <MauiXaml Update="Themes\Shadows.xaml">
+	    <Generator>MSBuild:Compile</Generator>
+	  </MauiXaml>
+	  <MauiXaml Update="Themes\Spacing.xaml">
+	    <Generator>MSBuild:Compile</Generator>
+	  </MauiXaml>
 	  <MauiXaml Update="Themes\Styles.xaml">
+	    <Generator>MSBuild:Compile</Generator>
+	  </MauiXaml>
+	  <MauiXaml Update="Themes\Theme.xaml">
+	    <Generator>MSBuild:Compile</Generator>
+	  </MauiXaml>
+	  <MauiXaml Update="Themes\Typography.xaml">
+	    <Generator>MSBuild:Compile</Generator>
+	  </MauiXaml>
+	  <MauiXaml Update="Views\DashboardPage.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>
 	</ItemGroup>
