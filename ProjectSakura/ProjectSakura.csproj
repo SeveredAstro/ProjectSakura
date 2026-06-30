@@ -57,35 +57,27 @@
 	</ItemGroup>
 
 	<ItemGroup>
+		<PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
 		<PackageReference Include="Microsoft.Maui.Controls" Version="$(MauiVersion)" />
 		<PackageReference Include="Microsoft.Maui.Controls.Compatibility" Version="$(MauiVersion)" />
 		<PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="8.0.1" />
 	</ItemGroup>
 
 	<ItemGroup>
-	  <Folder Include="Assets\Branding\Logo\" />
-	  <Folder Include="Assets\Branding\Icons\" />
-	  <Folder Include="Assets\Branding\Splash\" />
-	  <Folder Include="Assets\Mockups\" />
-	  <Folder Include="Assets\Marketing\" />
-	  <Folder Include="Assets\Sensei\Aiko\" />
-	  <Folder Include="Assets\Sensei\Hiro\" />
-	  <Folder Include="Assets\Sensei\Emi\" />
-	  <Folder Include="Assets\Sensei\Kenji\" />
-	  <Folder Include="Assets\Wallpapers\" />
+	  <Folder Include="Assets\Data\" />
+	  <Folder Include="Assets\AI\" />
+	  <Folder Include="Assets\Templates\" />
+	  <Folder Include="Controls\" />
 	  <Folder Include="docs\architecture\" />
 	  <Folder Include="docs\design\" />
 	  <Folder Include="docs\api\" />
 	  <Folder Include="docs\screenshots\" />
 	  <Folder Include="docs\ui\" />
-	  <Folder Include="Models\" />
 	  <Folder Include="Helpers\" />
-	  <Folder Include="Controls\" />
 	  <Folder Include="Fonts\" />
 	  <Folder Include="Data\" />
 	  <Folder Include="Interfaces\" />
 	  <Folder Include="Navigation\" />
-	  <Folder Include="ViewModels\" />
 	</ItemGroup>
 
 	<ItemGroup>

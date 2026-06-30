@@ -148,6 +148,33 @@
                 Value="0,8" />
     </Style>
 
+    <Style
+    x:Key="CardStyle"
+    TargetType="Border">
+
+        <Setter Property="Background"
+            Value="{StaticResource CardColor}" />
+
+        <Setter Property="Stroke"
+            Value="{StaticResource BorderColor}" />
+
+        <Setter Property="StrokeThickness"
+            Value="1" />
+
+        <Setter Property="Padding"
+            Value="20" />
+
+        <Setter Property="Margin"
+            Value="0,10" />
+
+        <Setter Property="StrokeShape">
+
+            <RoundRectangle CornerRadius="18"/>
+
+        </Setter>
+
+    </Style>
+
     <!-- ========================= -->
     <!-- CollectionView -->
     <!-- ========================= -->
