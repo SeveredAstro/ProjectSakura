@@ -1,8 +1,9 @@
 ﻿using CommunityToolkit.Mvvm.ComponentModel;
+using ProjectSakura.ViewModels.Base;
 
 namespace ProjectSakura.ViewModels;
 
-public partial class DashboardViewModel : ObservableObject
+public partial class DashboardViewModel : BaseViewModel
 {
     [ObservableProperty]
     private string senseiName = "Sensei Placeholder";

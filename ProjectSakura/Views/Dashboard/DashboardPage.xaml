@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    x:Class="ProjectSakura.Views.DashboardPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Dashboard"
+    Shell.NavBarIsVisible="False">
+
+    <ScrollView>
+
+        <VerticalStackLayout
+            Padding="25"
+            Spacing="20">
+
+            <!-- Header -->
+
+            <Label
+                Text="🌸 Project Sakura"
+                FontSize="32"
+                FontAttributes="Bold"
+                HorizontalOptions="Center" />
+
+            <Label
+                Text="Welcome back, Josh!"
+                FontSize="24"
+                FontAttributes="Bold" />
+
+            <Label
+                Text="Ready to continue your Japanese journey?"
+                Style="{StaticResource BodyText}" />
+
+            <!-- Dashboard Grid -->
+
+            <Grid
+                ColumnDefinitions="*,*"
+                RowDefinitions="Auto,Auto,Auto"
+                ColumnSpacing="15"
+                RowSpacing="15">
+
+                <!-- Study -->
+
+                <Button
+                    Grid.Row="0"
+                    Grid.Column="0"
+                    Text="📚&#10;Study"
+                    Clicked="Study_Clicked" />
+
+                <!-- Kana -->
+
+                <Button
+                    Grid.Row="0"
+                    Grid.Column="1"
+                    Text="あ&#10;Kana"
+                    Clicked="Kana_Clicked" />
+
+                <!-- Vocabulary -->
+
+                <Button
+                    Grid.Row="1"
+                    Grid.Column="0"
+                    Text="語&#10;Vocabulary"
+                    Clicked="Vocabulary_Clicked" />
+
+                <!-- Grammar -->
+
+                <Button
+                    Grid.Row="1"
+                    Grid.Column="1"
+                    Text="文&#10;Grammar"
+                    Clicked="Grammar_Clicked" />
+
+                <!-- Kanji -->
+
+                <Button
+                    Grid.Row="2"
+                    Grid.Column="0"
+                    Text="漢&#10;Kanji"
+                    Clicked="Kanji_Clicked" />
+
+                <!-- Statistics -->
+
+                <Button
+                    Grid.Row="2"
+                    Grid.Column="1"
+                    Text="📊&#10;Statistics"
+                    Clicked="Statistics_Clicked" />
+
+            </Grid>
+
+            <!-- Bottom Buttons -->
+
+            <HorizontalStackLayout
+                HorizontalOptions="Center"
+                Spacing="20">
+
+                <Button
+                    Text="⚙ Settings"
+                    Clicked="Settings_Clicked" />
+
+                <Button
+                    Text="ℹ About"
+                    Clicked="About_Clicked" />
+
+            </HorizontalStackLayout>
+
+            <!-- Version -->
+
+            <Label
+                Text="Version 0.1.0"
+                HorizontalOptions="Center"
+                Opacity="0.6"
+                FontSize="12" />
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>
